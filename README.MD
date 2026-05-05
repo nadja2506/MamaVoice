@@ -7,12 +7,12 @@ Mama Voice provides personalised maternal health information through short daily
  
 The app has six main screens:
  
-- **Welcome** — language selection with spoken instructions
-- **Quiz** — 10-question voice-based knowledge assessment across five health domains
-- **Gap Results** — personalised knowledge map showing scores per topic
-- **Daily Setup** — choose when to receive the daily message (timed to prayer rhythms)
-- **Home** — daily audio message player with knowledge progress tracking
-- **Chatbot** — AI-powered question answering using Claude Haiku, with voice input
+- **Welcome**-language selection with spoken instructions
+- **Quiz**-10-question voice-based knowledge assessment across five health domains
+- **Gap Results**-personalised knowledge map showing scores per topic
+- **Daily Setup**-choose when to receive the daily message (timed to prayer rhythms)
+- **Home**-daily audio message player with knowledge progress tracking
+- **Chatbot**-AI-powered question answering using Claude Haiku, with voice input
 ## Prerequisites
  
 - Node.js installed on your machine
